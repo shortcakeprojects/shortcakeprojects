@@ -1,6 +1,6 @@
 <p align="center"
         
-![](https://komarev.com/ghpvc/?username=hatsguy&label=>⩊<&color=#07B7B7) 　　　✦　　　.　　. 　 ˚　.　　　　　 . ✦　　　 　˚　　　　 . 　  strawpage wip
+![](https://komarev.com/ghpvc/?username=hatsguy&label=>⩊<&color=07B7B7) 　　　✦　　　.　　. 　 ˚　.　　　　　 . ✦　　　 　˚　　　　 . 　  strawpage wip
 </p>
 
 <p align="center"
